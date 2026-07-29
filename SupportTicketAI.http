@@ -1,0 +1,6 @@
+@SupportTicketAI_HostAddress = http://localhost:5233
+
+GET {{SupportTicketAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

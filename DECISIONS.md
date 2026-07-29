@@ -1,0 +1,8 @@
+- This system integrates gemini api and gives analysed response.
+- TicketController is the starting point of the app.
+- Used dependency injection for providing services so that controllers don't have to create object manually everytime.
+- It is further divided into Gemini Service and AppDbContext. 
+- I used Gemini to classify support tickets by predicting the category and sentiment, as it is good at understanding natural language.
+- AppDbContext is like a bridge which shows changes in the database.
+- I used SQL Server because it integrates well with Entity Framework Core.
+- Entities represent the database structure so DTOs are made in order to pass just the required data between client and server.
